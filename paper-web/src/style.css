@@ -1,0 +1,200 @@
+:root {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+
+  /* Element Plus theme */
+  --el-color-primary: #7dd3fc;
+  --el-color-primary-light-3: rgba(125, 211, 252, 0.7);
+  --el-color-primary-light-5: rgba(125, 211, 252, 0.42);
+  --el-color-primary-light-7: rgba(125, 211, 252, 0.22);
+  --el-color-primary-light-9: rgba(125, 211, 252, 0.12);
+  --el-border-color: rgba(255, 255, 255, 0.12);
+  --el-text-color-primary: rgba(255, 255, 255, 0.88);
+  --el-text-color-regular: rgba(255, 255, 255, 0.72);
+  --el-bg-color: rgba(14, 18, 34, 0.72);
+  --el-bg-color-overlay: rgba(12, 16, 30, 0.86);
+  --el-fill-color-blank: rgba(12, 16, 30, 0.86);
+  --el-mask-color: rgba(0, 0, 0, 0.55);
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(1100px 560px at 18% 10%, rgba(125, 211, 252, 0.14), transparent 58%),
+    radial-gradient(980px 560px at 82% 16%, rgba(167, 139, 250, 0.16), transparent 62%),
+    radial-gradient(1100px 640px at 50% 96%, rgba(96, 165, 250, 0.08), transparent 60%),
+    linear-gradient(180deg, #070916 0%, #07081a 55%, #050716 100%);
+  color: rgba(255, 255, 255, 0.88);
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.18;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 46px 46px;
+  mask-image: radial-gradient(circle at 50% 30%, rgba(0, 0, 0, 1), transparent 72%);
+}
+
+#app {
+  height: 100%;
+  width: 100%;
+}
+
+/* ElementPlus - 玻璃拟态卡片 */
+.el-card {
+  border-radius: 14px;
+}
+
+.el-card.is-always-shadow {
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.35);
+}
+
+.el-card,
+.el-dialog {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.el-card {
+  background: rgba(12, 16, 30, 0.55);
+  backdrop-filter: blur(16px);
+}
+
+.el-dialog {
+  background: rgba(12, 16, 30, 0.72) !important;
+  backdrop-filter: blur(18px);
+}
+
+.el-dialog__header {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.el-dialog__title {
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.el-table {
+  --el-table-header-bg-color: rgba(255, 255, 255, 0.04);
+  --el-table-row-hover-bg-color: rgba(167, 139, 250, 0.08);
+  background: transparent;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.el-table th.el-table__cell {
+  background: rgba(255, 255, 255, 0.04) !important;
+}
+
+.el-table tr,
+.el-table td.el-table__cell {
+  background: rgba(255, 255, 255, 0.02) !important;
+}
+
+.el-input__wrapper,
+.el-select__wrapper,
+.el-textarea__inner {
+  background: rgba(255, 255, 255, 0.04) !important;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.10) inset !important;
+}
+
+.el-form-item__label {
+  color: rgba(255, 255, 255, 0.72) !important;
+}
+
+.el-input__inner,
+.el-textarea__inner {
+  color: rgba(255, 255, 255, 0.86) !important;
+}
+
+.el-input__inner::placeholder,
+.el-textarea__inner::placeholder {
+  color: rgba(255, 255, 255, 0.45) !important;
+}
+
+.el-select .el-select__placeholder {
+  color: rgba(255, 255, 255, 0.45) !important;
+}
+
+.el-input-number .el-input-number__decrease,
+.el-input-number .el-input-number__increase {
+  background: rgba(255, 255, 255, 0.04) !important;
+  color: rgba(255, 255, 255, 0.75) !important;
+  border-color: rgba(255, 255, 255, 0.10) !important;
+}
+
+.el-input__wrapper.is-focus,
+.el-select__wrapper.is-focused {
+  box-shadow: 0 0 0 1px rgba(125, 211, 252, 0.55) inset !important;
+}
+
+.el-button--primary {
+  background: linear-gradient(90deg, rgba(125, 211, 252, 0.92), rgba(167, 139, 250, 0.92)) !important;
+  border: none !important;
+}
+
+.el-button--primary:hover {
+  filter: brightness(1.05);
+}
+
+/* Popper overlays: Select/Dropdown/DatePicker/Tooltip */
+.el-popper.is-light,
+.el-popper.is-light > .el-popper__arrow:before {
+  background: rgba(12, 16, 30, 0.90) !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+.el-popper.is-light {
+  color: rgba(255, 255, 255, 0.86) !important;
+  backdrop-filter: blur(18px);
+}
+
+.el-select-dropdown,
+.el-dropdown-menu,
+.el-autocomplete-suggestion,
+.el-picker-panel {
+  background: rgba(12, 16, 30, 0.90) !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+  backdrop-filter: blur(18px);
+}
+
+.el-select-dropdown__item,
+.el-dropdown-menu__item {
+  color: rgba(255, 255, 255, 0.82) !important;
+}
+
+.el-select-dropdown__item.hover,
+.el-select-dropdown__item:hover,
+.el-dropdown-menu__item:hover {
+  background: rgba(167, 139, 250, 0.14) !important;
+}
+
+.el-select-dropdown__item.selected {
+  color: rgba(125, 211, 252, 0.95) !important;
+}
+
+.el-popper .el-scrollbar__view {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+/* 侧边菜单暗色适配 */
+.el-menu {
+  --el-menu-bg-color: transparent;
+  --el-menu-text-color: rgba(255, 255, 255, 0.72);
+  --el-menu-active-color: #00e0ff;
+}
+
+.el-menu-item.is-active {
+  background: rgba(125, 211, 252, 0.12) !important;
+}
+
+.el-menu-item:hover {
+  background: rgba(167, 139, 250, 0.12) !important;
+}
